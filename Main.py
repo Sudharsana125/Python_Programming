@@ -1,3 +1,15 @@
+i = 1
+
+while i <= 5:
+    j = 5
+
+    while j >= i:
+        print("*", end=" ")
+        j = j - 1
+
+    print()
+    i = i + 1
+
 num = map(int,input("Enetr the number: ").split())
 for i in num :
     if i % 2==0:
