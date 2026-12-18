@@ -1,3 +1,44 @@
+n = input("Enter a number: ")
+
+reverse = n[::-1]
+
+print("Reversed number:", reverse)
+
+def sum_of_digits(num):
+    total = 0
+
+    while num > 0:
+        digit = num % 10
+        total = total + digit
+        num = num // 10
+
+    return total
+num = int(input("Enter the number: "))
+print("Sum of digits:", sum_of_digits(num))
+
+def is_palindrome(text):
+    if text[::-1] == text:
+        return "palindrome"
+    else:
+        return "Palindrome"
+text = input("Enter the string: ")
+print(is_palindrome(text))
+
+def count_vowels(text):
+    for char in text:
+        if char in "aeiou":
+             print(char)
+text = input("Enter the text: ")
+print(count_vowels(text))
+
+def factorial(num):
+    result = 1
+    while num >= 1:
+        result = result*num
+        num = num - 1
+    return result
+num = int(input("Enter the number: "))
+print(factorial(num))
 
 def greatest(a,b):
     if a > b:
