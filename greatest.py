@@ -1,3 +1,34 @@
+num = int(input())
+result = 1
+while num>=1:
+    result = result * num
+    num = num - 1
+print(result)
+
+
+n = int(input())
+for i in range(n):
+    for j in range(n-i):
+        print("*", end= " ")
+    print()
+
+rows = int(input())
+for i in range(1,rows+1):
+    for j in range(i-1):
+        print(" ", end= " ")
+    for k in range(2* (rows - i) + 1):
+        print("*", end = " ")
+
+    print()
+
+numbers = list(map(int,input().split()))
+smallest = numbers[0]
+for i in numbers:
+    if i < smallest:
+        smallest = i
+print(smallest)
+
+
 
 numbers = list(map(int, input().split()))
 greatest= numbers[0]

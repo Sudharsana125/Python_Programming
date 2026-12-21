@@ -1,3 +1,66 @@
+def sumofevery(num):
+    total = 0
+    while num>0:
+        digit = num % 10
+        total = total + digit
+        num = num // 10
+    return total
+
+def sum_of(number):
+    total = 0
+    for num in number:
+        total = total + sumofevery(num)
+    return total
+number = list(map(int,input().split()))
+print(sum_of(number))
+
+
+
+
+
+
+def sumofdigi(nums):
+    total = 0
+    for num in nums:
+        total = total + num
+    return total
+nums = list(map(int,input().split()))
+print(sumofdigi(nums))
+
+
+
+nums= list(map(int,input().split()))
+total = 0
+for num in nums:
+    total = total +num
+print(total)
+
+def sumofeve(numbers):
+    total = 0
+    for num in numbers:
+        if num % 2 != 0:
+            sums= num ** 3
+            total = total + sums
+    return total
+numbers = list(map(int,input().split()))
+print(sumofeve(numbers))
+
+def all_num(numbers):
+    total = 0
+    for num in numbers:
+        total = total + num
+    return total
+numbers = list(map(int,input().split()))
+print(all_num(numbers))
+
+def add_num(a,b):
+    result = a + b
+    return result
+a = int(input())
+b = int(input())
+print(add_num(a,b))
+
+
 n = input("Enter a number: ")
 
 reverse = n[::-1]
