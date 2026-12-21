@@ -5,7 +5,7 @@
 // Language: Python3
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/candy/
-// Solved on: 2026-12-21T03:46:11.097Z
+// Solved on: 2026-12-21T03:46:47.387Z
 
 class Solution:
     def candy(self, ratings):
