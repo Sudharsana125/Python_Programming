@@ -1,17 +1,9 @@
-// Problem: FLOW006
+// Problem: Welcome to the CodeChef AI Tutor
 // Platform: codechef
-// Language: t = int(input())
-for _ in range(t):
-    n = int(input())
-    sum = 0
-    while n != 0:
-        d = n % 10
-        sum += d
-        n //= 10
-    print(sum)
+// Language: Python3
 // Verdict: Accepted
 // URL: https://www.codechef.com/practice/course/basic-math/BASICMATH/problems/FLOW006?tab=solution&utm_source=chatgpt.com
-// Solved on: 2026-12-22T06:22:09.106Z
+// Solved on: 2026-12-22T06:23:24.375Z
 
 T = int(input())
 for _ in range(T):
