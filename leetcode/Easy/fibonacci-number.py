@@ -1,10 +1,11 @@
 // Problem: Fibonacci Number
 // Platform: leetcode
+// Contest: Easy
 // Rating/Difficulty: Easy
-// Language: python
+// Language: Python3
 // Verdict: Accepted
-// URL: https://leetcode.com/problems/fibonacci-number/
-// Solved on: 2026-12-22T06:11:20.142Z
+// URL: https://leetcode.com/problems/fibonacci-number/submissions/2222340922/?utm_source=chatgpt.com
+// Solved on: 2026-12-22T06:11:28.242Z
 
 class Solution(object):
     def fib(self, n):
